@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f5f0;
+            color: #333;
+        }
+
+        header {
+            background: #252525;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #f4a261;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #3b2418, #a45b32);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .hero a {
+            background: #f4a261;
+            color: #222;
+            padding: 14px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .features {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        .card h3 {
+            color: #a45b32;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #252525;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Restaurant Management</h2>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="#features">Services</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Our Restaurant</h1>
+
+    <p>Delicious Food, Excellent Service and Great Experience.</p>
+
+    <a href="#features">Explore Our Services</a>
+</section>
+
+<section class="features" id="features">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Food Menu</h3>
+            <p>Manage restaurant food items and categories.</p>
+        </div>
+
+        <div class="card">
+            <h3>Customers</h3>
+            <p>Manage customer information easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>Orders</h3>
+            <p>Create and manage restaurant orders.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Restaurant Management System. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
