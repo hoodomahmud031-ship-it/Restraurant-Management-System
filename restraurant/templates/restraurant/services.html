@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .sidebar {
+            width: 230px;
+            height: 100vh;
+            background: #29221f;
+            color: white;
+            position: fixed;
+            padding: 25px 15px;
+        }
+
+        .sidebar h2 {
+            color: #f28c28;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin-bottom: 8px;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #e87524;
+        }
+
+        .main {
+            margin-left: 230px;
+            padding: 30px;
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #8b4513;
+            margin-bottom: 10px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px #ddd;
+            border-bottom: 5px solid #e87524;
+        }
+
+        .service-card .icon {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .service-card h2 {
+            color: #8b4513;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #777;
+            line-height: 1.6;
+        }
+
+        @media(max-width: 900px) {
+            .services {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .sidebar {
+                width: 150px;
+                padding: 15px 8px;
+            }
+
+            .main {
+                margin-left: 150px;
+                padding: 12px;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Restaurant</h2>
+
+    <a href="{% url 'dashboard' %}">Dashboard</a>
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'menu' %}">Menu</a>
+    <a href="{% url 'customers' %}">Customers</a>
+    <a href="{% url 'orders' %}">Orders</a>
+    <a href="{% url 'services' %}" class="active">Services</a>
+    <a href="/admin/">Admin Panel</a>
+</div>
+
+<div class="main">
+
+    <div class="header">
+        <h1>Our Services</h1>
+        <p>Welcome to our Restaurant Management System</p>
+    </div>
+
+    <div class="services">
+
+        <div class="service-card">
+            <div class="icon">🍽️</div>
+            <h2>Dine In</h2>
+            <p>
+                Enjoy delicious meals inside our restaurant
+                with comfortable seating and excellent service.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🥡</div>
+            <h2>Take Away</h2>
+            <p>
+                Order your favorite food and take it
+                away to enjoy wherever you like.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🚚</div>
+            <h2>Food Delivery</h2>
+            <p>
+                Get your favorite meals delivered
+                directly to your home or office.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

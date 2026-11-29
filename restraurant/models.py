@@ -57,13 +57,16 @@ class Order(models.Model):
         choices=STATUS_CHOICES,
         default='Pending'
     )
-   
+
+    @property
+    def total_price(self):
+        return sum(
+            item.subtotal for item in self.items.all()
+        )
+
     def __str__(self):
         return f"Order #{self.id}"
 
-        @property
-        def total_price(self):
-            return sum(item.subtotal for item in self.items.all())
 
 class OrderItem(models.Model):
     order = models.ForeignKey(

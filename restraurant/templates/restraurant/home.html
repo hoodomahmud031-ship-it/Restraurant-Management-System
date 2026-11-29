@@ -104,6 +104,53 @@
             text-align: center;
             padding: 20px;
         }
+        .service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+.service-card {
+    display: block;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 3px 12px #ddd;
+    transition: 0.3s;
+    border-bottom: 4px solid #e87524;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px #ccc;
+}
+
+.service-card h3 {
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #777;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.service-card span {
+    color: #e87524;
+    font-weight: bold;
+}
+
+@media(max-width: 700px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
     </style>
 </head>
 
@@ -114,7 +161,7 @@
 
     <nav>
         <a href="/">Home</a>
-        <a href="#features">Services</a>
+       <a href="#features">Services</a>
     </nav>
 </header>
 
@@ -123,32 +170,44 @@
 
     <p>Delicious Food, Excellent Service and Great Experience.</p>
 
-    <a href="#features">Explore Our Services</a>
+   <a href="#features">Explore Our Services</a>
 </section>
 
 <section class="features" id="features">
+
     <h2>Our Services</h2>
 
-    <div class="cards">
+    <div class="service-container">
 
-        <div class="card">
-            <h3>Food Menu</h3>
-            <p>Manage restaurant food items and categories.</p>
-        </div>
+        <a href="{% url 'menu' %}" class="service-card">
+            <h3>🍽️ Food Menu</h3>
+            <p>
+                Manage restaurant food
+                items and categories.
+            </p>
+            <span>Explore Menu →</span>
+        </a>
 
-        <div class="card">
-            <h3>Customers</h3>
-            <p>Manage customer information easily.</p>
-        </div>
+        <a href="{% url 'customers' %}" class="service-card">
+            <h3>👥 Customers</h3>
+            <p>
+                Manage customer
+                information easily.
+            </p>
+            <span>View Customers →</span>
+        </a>
 
-        <div class="card">
-            <h3>Orders</h3>
-            <p>Create and manage restaurant orders.</p>
-        </div>
+        <a href="{% url 'orders' %}" class="service-card">
+            <h3>📋 Orders</h3>
+            <p>
+                Create and manage
+                restaurant orders.
+            </p>
+            <span>Manage Orders →</span>
+        </a>
 
     </div>
 </section>
-
 <footer>
     <p>© 2026 Restaurant Management System. All Rights Reserved.</p>
 </footer>
