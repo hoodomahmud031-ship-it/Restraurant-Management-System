@@ -1,4 +1,4 @@
-# 📦 Django Order Management System
+# Order Management System
 
 A web-based Order Management System built with Django, Python, HTML, CSS, JavaScript and SQLite. This application allows users to register, sign in, create and manage customer orders, calculate prices, apply discounts and track order statuses.
 
@@ -81,77 +81,6 @@ order_management/
             └── style.css
 ```
 
-## ⚙️ Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/awo211/Order-Managments-.git
-```
-
-### 2. Navigate to the project folder
-
-```bash
-cd Order-Managments-
-```
-
-If the `manage.py` file is inside a nested folder, enter that folder before running Django commands.
-
-### 3. Install dependencies
-
-```bash
-py -m pip install -r requirements.txt
-```
-
-### 4. Create database migrations
-
-```bash
-py manage.py makemigrations
-```
-
-### 5. Apply migrations
-
-```bash
-py manage.py migrate
-```
-
-### 6. Start the development server
-
-```bash
-py manage.py runserver
-```
-
-### 7. Open the application
-
-Visit:
-
-http://127.0.0.1:8000/
-
-## 🔐 Authentication
-
-Users can:
-
-- Create a new account.
-- Log in.
-- Log out.
-- Access order management pages after authentication.
-
-## 📦 Order Statuses
-
-- Pending
-- Processing
-- Completed
-- Cancelled
-
-## 🔮 Future Improvements
-
-- PDF invoice generation.
-- Sales reports and analytics.
-- Product inventory management.
-- Payment tracking.
-- Tax calculation.
-- Export orders to Excel.
-- Search and filtering.
 
 ## 👨‍💻 Author
 
@@ -159,10 +88,5 @@ Users can:
 
 GitHub: [@awo211](https://github.com/awo211)
 
-## 📄 License
-
-This project was developed for learning and educational purposes.
-
----
 
 ⭐ If you find this project useful, feel free to fork it and improve it.
